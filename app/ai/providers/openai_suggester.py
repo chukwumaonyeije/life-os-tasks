@@ -19,12 +19,12 @@ class OpenAISuggester:
 
     Environment Variables Required:
         - OPENAI_API_KEY: OpenAI API key
-        - AI_MODEL: Model name (default: gpt-4o-mini)
+        - AI_MODEL: Model name (default: gpt-6-luna)
     """
 
     def __init__(self):
         self.provider_name = "openai"
-        self.model_name = os.getenv("AI_MODEL", "gpt-4o-mini")
+        self.model_name = os.getenv("AI_MODEL", "gpt-6-luna")
         self.api_key = os.getenv("OPENAI_API_KEY")
 
         if not self.api_key:
